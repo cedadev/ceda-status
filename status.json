@@ -1,22 +1,5 @@
 [
   {
-    "status": "resolved",
-    "affectedServices": "All CEDA & JASMIN services",
-    "summary": "Advance notice of next regular scheduled maintenance day.",
-    "date": "2026-11-25T00:01",
-    "updates": [
-      {
-        "date": "2026-10-07T09:50",
-        "details": "Scheduled maintenance day Wednesday 25 November 2026: expect disruption to all CEDA & JASMIN services. Please plan your work accordingly.",
-        "url": "https://help.jasmin.ac.uk/docs/uncategorized/scheduled-maintenance/"
-      },
-      {
-        "date": "2026-11-25T17:30",
-        "details": "Work now completed. Normal service resumed."
-      }
-    ]
-  },
-  {
     "status": "degraded",
     "affectedServices": "jasmin-login applications",
     "summary": "Longer wait times due to increased application volume",
