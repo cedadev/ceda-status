@@ -24,18 +24,6 @@
     ]
   },
   {
-    "status": "degraded",
-    "affectedServices": "/work/xfc/vol10",
-    "summary": "Disk full - please clean up",
-    "date": "2026-11-23T09:00",
-    "updates": [
-      {
-        "date": "2026-11-23T09:00",
-        "details": "Vol10 is full, meaning no further writes would be possible. Please clean up. Check age of data with 'pan_du -sa [userdir]'"
-      }
-    ]
-  },
-  {
     "status": "down",
     "affectedServices": "All CEDA & JASMIN services",
     "summary": "STFC network disruption",
