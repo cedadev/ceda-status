@@ -38,5 +38,17 @@
         "details": "Network issues have returned today, again affecting access to CEDA & JASMIN web services (including Notebook Service). We are currently working on a fix."
       }
     ]
+  },
+  {
+    "status": "degraded",
+    "affectedServices": "CEDA archive systems",
+    "summary": "Possible disruption to the CEDA Archive whilst updates are rolled out",
+    "date": "2026-12-08T10:00",
+    "updates": [
+      {
+        "date": "2026-12-03T15:00",
+        "details": "Updates will be rolled out to several CEDA archive systems on Tuesday 8th December from 10am. During this time direct links to catalogue records are expected to remain, but search and some details on records will be unavailable."
+      }
+    ]
   }
 ]
