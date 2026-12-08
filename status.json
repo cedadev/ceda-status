@@ -40,7 +40,7 @@
     ]
   },
   {
-    "status": "degraded",
+    "status": "at risk",
     "affectedServices": "CEDA archive systems",
     "summary": "Possible disruption to the CEDA Archive whilst updates are rolled out",
     "date": "2026-12-08T10:00",
@@ -48,11 +48,15 @@
       {
         "date": "2026-12-03T15:00",
         "details": "Updates will be rolled out to several CEDA archive systems on Tuesday 8th December from 10am. During this time direct links to catalogue records are expected to remain, but search and some details on records will be unavailable."
+      },
+      {
+        "date": "2026-12-08T16:00",
+        "details": "The updates have been completed successfully, however there are some services that are currently degraded at the moment due to other issues with Elasticsearch and Kubernetes. We are currently looking into this."
       }
     ]
   },
   {
-    "status": "down",
+    "status": "at risk",
     "affectedServices": "dap.ceda.ac.uk",
     "summary": "The CEDA DAP service is currently down",
     "date": "2026-12-07T10:00",
@@ -60,6 +64,10 @@
       {
         "date": "2026-12-07T10:00",
         "details": "dap.ceda.ac.uk is currently unavailable. We are looking into the issue and endeavour to find a solution as soon as possible."
+      },
+      {
+        "date": "2026-12-07T16:00",
+        "details": "dap.ceda.ac.uk is back online. We will keep you updated if further issues arise"
       }
     ]
   }
