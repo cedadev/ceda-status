@@ -70,5 +70,18 @@
         "details": "dap.ceda.ac.uk is back online. We will keep you updated if further issues arise"
       }
     ]
+  },
+  {
+    "status": "down",
+    "affectedServices": "all",
+    "summary": "Advance notice of next regular scheduled maintenance day.",
+    "date": "2027-01-12T00:01",
+    "updates": [
+      {
+        "date": "2026-12-09T08:50",
+        "details": "Scheduled maintenance day Tuesday 12 January 2027: expect disruption to all CEDA & JASMIN services. Please plan your work accordingly.",
+        "url": "https://help.jasmin.ac.uk/docs/uncategorized/scheduled-maintenance/"
+      }
+    ]
   }
 ]
