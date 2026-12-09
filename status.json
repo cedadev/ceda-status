@@ -83,5 +83,17 @@
         "url": "https://help.jasmin.ac.uk/docs/uncategorized/scheduled-maintenance/"
       }
     ]
+  },
+  {
+    "status": "down",
+    "affectedServices": "SSH connections",
+    "summary": "Brief interruption due to restart of service component.",
+    "date": "2026-12-09T17:00",
+    "updates": [
+      {
+        "date": "2026-12-09T11:45",
+        "details": "SSH connections may be dropped and need reconnecting due to restart of a service component at 17:00 today Wed 9 Dec."
+      }
+    ]
   }
 ]
