@@ -95,5 +95,17 @@
         "details": "SSH connections may be dropped and need reconnecting due to restart of a service component at 17:00 today Wed 9 Dec."
       }
     ]
+  },
+  {
+    "status": "down",
+    "affectedServices": "All",
+    "summary": "Advance notice: servers to be rebooted overnight Wed 16 Dec.",
+    "date": "2026-12-16T17:00",
+    "updates": [
+      {
+        "date": "2026-12-10T08:30",
+        "details": "In order to apply essential software updates, servers will need to be rebooted overnight starting from 17:00 on Wed 16 Dec. Work expected to be complete by following morning but possibility of some over-run into Thursday morning 17 Dec."
+      }
+    ]
   }
 ]
