@@ -85,6 +85,10 @@
       {
         "date": "2026-12-10T08:30",
         "details": "In order to apply essential software updates, servers will need to be rebooted overnight starting from 17:00 on Wed 16 Dec. Work expected to be complete by following morning but possibility of some over-run into Thursday morning 17 Dec."
+      },
+      {
+        "date": "2026-12-16T16:23",
+        "details": "Slurm to be considered at risk morning of Thursday 17 Dec"
       }
     ]
   }
