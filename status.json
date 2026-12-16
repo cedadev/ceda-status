@@ -27,15 +27,11 @@
     "status": "degraded",
     "affectedServices": "CEDA & JASMIN web services",
     "summary": "Web services slow or unavailable",
-    "date": "2026-11-20T10:00",
+    "date": "2026-12-16T13:00",
     "updates": [
       {
-        "date": "2026-11-26T10:00",
-        "details": "We have seen improved performance with CEDA & JASMIN web services, but we are still monitoring the situation."
-      },
-      {
-        "date": "2026-11-30T13:30",
-        "details": "Network issues have returned today, again affecting access to CEDA & JASMIN web services (including Notebook Service). We are currently working on a fix."
+        "date": "2026-12-16T13:00",
+        "details": "Services intermittently unstable today - team investigating."
       }
     ]
   },
