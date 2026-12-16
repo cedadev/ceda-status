@@ -31,7 +31,7 @@
     "updates": [
       {
         "date": "2026-12-16T16:50",
-        "details": "Since 08:30 today CEDA archive & JASMIN services are seeing elevated numbers of connections, 3x more than recent weeks. We are working on improving services to handle this. However, one of the interventions will involve turning off the proxy in front of all JASMIN and CEDA services, which would log everyone out from sci machines, Jupyter notebooks etc. As a result, we plan on deploying these changes overnight, or first thing tomorrow morning. There may be further changes made throughout tomorrow, but they should not have the same level of disruption."
+        "details": "Since 0830 today CEDA archive & JASMIN services are seeing elevated numbers of connections, 3x more than recent weeks. We are working on improving services to handle this. However, one of the interventions will involve turning off the proxy in front of all JASMIN and CEDA services, which would log everyone out from sci machines, Jupyter notebooks etc. As a result, we plan on deploying these changes overnight, or first thing tomorrow morning. There may be further changes made throughout tomorrow, but they should not have the same level of disruption."
       },
       {
         "date": "2026-12-16T13:00",
