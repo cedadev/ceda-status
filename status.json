@@ -88,7 +88,7 @@
     "updates": [
       {
         "date": "2026-12-17T08:10",
-        "details": "Some services including login and LOTUS (Slurm) still having issues this morning after overnight maintenance."
+        "details": "Some services including LOTUS (Slurm) still having issues this morning after overnight maintenance."
       },
       {
         "date": "2026-12-10T08:30",
