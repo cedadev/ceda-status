@@ -18,7 +18,7 @@
     "date": "2026-12-17T12:00",
     "updates": [
       {
-        "date": "2026-12-17T11:00",
+        "date": "2026-12-17T12:00",
         "details": "The JASMIN Notebooks service is currently down due to essential maintenance and unlikely to be back until next week (w/c 21 Dec)."
       }
     ]
@@ -30,7 +30,7 @@
     "date": "2026-12-17T12:00",
     "updates": [
       {
-        "date": "2026-12-17T11:00",
+        "date": "2026-12-17T12:00",
         "details": "The LOTUS cluster is currently down due to essential Slurm maintenance. Watch this space for further updates."
       }
     ]
