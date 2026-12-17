@@ -81,14 +81,14 @@
     ]
   },
   {
-    "status": "down",
+    "status": "degraded",
     "affectedServices": "All",
     "summary": "Advance notice: servers to be rebooted overnight Wed 16 Dec.",
     "date": "2026-12-16T17:00",
     "updates": [
       {
-        "date": "2026-12-17T08:10",
-        "details": "Some services including LOTUS (Slurm) still having issues this morning after overnight maintenance."
+        "date": "2026-12-17T08:20",
+        "details": "Some services including login and LOTUS (Slurm) still having issues this morning after overnight maintenance. It is likely that further interventions will be needed later."
       },
       {
         "date": "2026-12-10T08:30",
