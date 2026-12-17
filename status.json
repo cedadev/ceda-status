@@ -87,6 +87,10 @@
     "date": "2026-12-16T17:00",
     "updates": [
       {
+        "date": "2026-12-17T11:00",
+        "details": "Login and sci machines now open but Slurm and notebooks service are still down."
+      },
+      {
         "date": "2026-12-17T09:50",
         "details": "Some services including login and LOTUS (Slurm) still having issues this morning after overnight maintenance. It is likely that further interventions will be needed later. Notebooks service down until further notice."
       },
