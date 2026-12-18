@@ -36,11 +36,15 @@
     ]
   },
   {
-    "status": "down",
-    "affectedServices": "LOTUS cluster (Slurm)",
+    "status": "resolved",
+    "affectedServices": "LOTUS & ORCHID (Slurm)",
     "summary": "Down due to essential maintenance",
     "date": "2026-12-17T12:00",
     "updates": [
+      {
+        "date": "2026-12-18T09:00",
+        "details": "Slurm queues now reopened."
+      },
       {
         "date": "2026-12-17T16:30",
         "details": "Slurm queues now expected to reopen tomorrow (Friday) morning. Jobs now processing."
